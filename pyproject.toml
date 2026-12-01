@@ -1,0 +1,13 @@
+[project]
+name = "inverse-doc"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "cupy-cuda13x[ctk]>=14.2.0",
+    "phyid",
+    "pycatch22>=1.0.2",
+    "vbi[inference]>=0.4.4",
+]
+
+[tool.uv.sources]
+phyid = { git = "https://github.com/Imperial-MIND-lab/integrated-info-decomp.git" }

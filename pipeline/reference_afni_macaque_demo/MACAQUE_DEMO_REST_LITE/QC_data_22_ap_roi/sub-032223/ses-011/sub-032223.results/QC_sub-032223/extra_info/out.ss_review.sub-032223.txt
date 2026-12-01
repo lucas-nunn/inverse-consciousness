@@ -1,0 +1,47 @@
+
+subject ID                : sub-032223
+AFNI version              : AFNI_21.3.03
+AFNI package              : linux_ubuntu_16_64_glw_local_shared
+TR                        : 2.5
+TRs removed (per run)     : 2
+num stim classes provided : 0
+final anatomy dset        : anat_final.sub-032223+tlrc.HEAD
+final stats dset          : NO_STATS
+final errts dset          : errts.sub-032223.tproject+tlrc.HEAD
+orig voxel counts         : 72	72	49
+orig voxel resolution     : 1.250000	1.250000	1.250000
+orig volume center        : 0.538120	-10.782219	16.813259
+final voxel resolution    : 1.250000	1.250000	1.250000
+
+motion limit              : 0.1
+num TRs above mot limit   : 18
+average motion (per TR)   : 0.0549972
+average censored motion   : 0.0382599
+max motion displacement   : 2.42131
+max censored displacement : 0.857457
+outlier limit             : 0.02
+average outlier frac (TR) : 0.00553255
+num TRs above out limit   : 24
+
+num runs found            : 2
+num TRs per run           : 208 208
+num TRs per run (applied) : 194 179
+num TRs per run (censored): 14 29
+fraction censored per run : 0.0673077 0.139423
+TRs total (uncensored)    : 416
+TRs total                 : 373
+degrees of freedom used   : 34
+degrees of freedom left   : 339
+
+TRs censored              : 43
+censor fraction           : 0.103365
+num regs of interest      : 0
+
+TSNR average              : 34.408
+global correlation (GCOR) : 0.00384502
+anat/EPI mask Dice coef   : 0.827214
+anat/templ mask Dice coef : 0.975819
+blur estimates (ACF)      : 0.976067 0.760198 5.24446
+blur estimates (FWHM)     : 0 0 0
+
+

@@ -1,0 +1,14 @@
+itemtype     :: CBAR
+cbar         :: "  62=red  53=oran-red  44=orange  35=oran-yell  26=yell-oran  17=yellow  9=lt-blue2  4=blue  0=none"
+pbar_fname   :: "qc_11_regr_tsnr_vreg.pbar.jpg"
+pbar_bot     :: "0"
+pbar_top     :: "62"
+pbar_comm    :: "95%ile in mask"
+vthr         :: "0"
+vthr_comm    :: ""
+gen_comm     :: " cbar: hot color range (5-95%ile TSNR in mask):   9 -  62"
+ulay_bot     :: "0.000000"
+ulay_top     :: "1037.134560"
+ulay_globran :: "VOLUME"
+ulay_comm    :: ""
+

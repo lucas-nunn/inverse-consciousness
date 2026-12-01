@@ -1,0 +1,13 @@
+# agent wiki (local memory, not for version control)
+wiki/
+
+# python / uv
+.venv/
+__pycache__/
+*.py[cod]
+
+# sbi / tensorboard training logs
+sbi-logs/
+
+data/
+archive/
